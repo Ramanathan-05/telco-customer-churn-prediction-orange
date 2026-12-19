@@ -6,6 +6,8 @@ A customer churn analysis project built with Orange Data Mining. It compares thr
 
 The project uses the Telco Customer Churn dataset, with 7,043 customer records. The target is `Churn`, with the classes `Yes` and `No`.
 
+
+
 ## Models
 
 - Decision Tree
@@ -72,4 +74,27 @@ The Mosaic plots show different churn proportions across customer groups. These 
 
 ## Project Files
 
-Add the Orange workflow (`.ows`), dataset, exported predictions, and screenshots to the repository if you want others to review or reproduce the project.
+```text
+data/
+  WA_Fn-UseC_-Telco-Customer-Churn.tab
+
+workflow/
+  customer churn predictor.ows
+
+models/
+  Add exported .pkcls model files here
+
+outputs/
+  churn_predictions.tab
+
+screenshots/
+  workflow-overview.png
+  cross-validation-scores.png
+  cross-validation-confusion-matrix.png
+  random-sampling-scores.png
+  random-sampling-confusion-matrix.png
+  feature-ranking.png
+  tech-support-mosaic.png
+
+diagrams/
+  workflow-block-diagram.png
